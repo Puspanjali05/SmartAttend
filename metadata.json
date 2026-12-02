@@ -1,0 +1,6 @@
+{
+  "name": "SmartAttend – OUTR",
+  "description": "Multi-Factor Web-Based Attendance System for Preventing Proxy Attendance at Odisha University of Technology and Research, Bhubaneswar.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
